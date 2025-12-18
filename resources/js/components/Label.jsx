@@ -1,0 +1,11 @@
+const Label = ({ htmlFor = "", className = "", children }) => {
+  return (
+    <label
+      htmlFor={htmlFor}
+      className={`block mb-4 text-sm font-medium text-gray-900 dark:text-white ${className}`}>
+      {children}
+    </label>
+  )
+}
+
+export default Label
